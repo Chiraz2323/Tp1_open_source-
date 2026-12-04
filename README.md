@@ -1,2 +1,13 @@
-# Tp1_open_source-
- Analyse de courbes de croissance bactérienne 
+Courbes de croissance bactérienne
+
+ Objectif
+Étudier la croissance bactérienne dans différentes conditions.
+
+Description des données
+Les données correspondent à des mesures de densité optique (DO600), réalisées chaque heure pendant 12 heures.
+
+Nom
+Chiraz Benhaddou
+
+Licence
+MIT
